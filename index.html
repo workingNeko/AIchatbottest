@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindCare - Student Mental Health</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header>
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <i class="fas fa-brain"></i>
+                <span>MindCare</span>
+            </a>
+            
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#features">Features</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Your Mental Health Matters</h1>
+            <p>A supportive space for students to navigate stress, anxiety, and academic pressure with confidence and care.</p>
+            <div class="hero-buttons">
+                <a href="#tools" class="cta-button primary">
+                    <i class="fas fa-comments"></i> Explore Tools
+                </a>
+                <a href="#resources" class="cta-button secondary">
+                    <i class="fas fa-book"></i> Learn More
+                </a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat">
+                <h3>85%</h3>
+                <p>Students feel stressed</p>
+            </div>
+            <div class="stat">
+                <h3>24/7</h3>
+                <p>Resources available</p>
+            </div>
+            <div class="stat">
+                <h3>100%</h3>
+                <p>Confidential</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>How We Can Help</h2>
+                <p>Comprehensive support for your mental wellbeing</p>
+            </div>
+            <div class="features-grid" id="featuresGrid">
+                <!-- Features will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section -->
+    <section class="resources" id="resources">
+        <div class="container">
+            <div class="section-title">
+                <h2>Mental Health Resources</h2>
+                <p>Curated content to support your journey</p>
+            </div>
+            <div class="resource-filters" id="resourceFilters">
+                <!-- Filters will be loaded by JavaScript -->
+            </div>
+            <div class="resources-grid" id="resourcesGrid">
+                <!-- Resources will be loaded by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools Section -->
+    <!-- <section class="tools" id="tools">
+        <div class="container">
+            <div class="section-title">
+                <h2>Interactive Tools</h2>
+                <p>Practical resources for immediate support</p>
+            </div>
+            <div class="tools-grid">
+                <div class="tool-card" id="moodTracker">
+                    <div class="tool-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Mood Tracker</h3>
+                    <p>Track your emotional patterns over time</p>
+                    <button class="tool-btn" onclick="openMoodTracker()">Start Tracking</button>
+                </div>
+                <div class="tool-card" id="breathingExercise">
+                    <div class="tool-icon">
+                        <i class="fas fa-wind"></i>
+                    </div>
+                    <h3>Breathing Exercise</h3>
+                    <p>Calm your mind with guided breathing</p>
+                    <button class="tool-btn" onclick="startBreathingExercise()">Start Exercise</button>
+                </div>
+                <div class="tool-card" id="journalTool">
+                    <div class="tool-icon">
+                        <i class="fas fa-book-open"></i>
+                    </div>
+                    <h3>Digital Journal</h3>
+                    <p>Express your thoughts privately</p>
+                    <button class="tool-btn" onclick="openJournal()">Open Journal</button>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+    <!-- Footer -->
+    <footer id="about">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>MindCare</h3>
+                    <p>Supporting student mental health through accessible resources and tools.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                        <li><a href="#tools">Tools</a></li>
+                        <li><a href="#about">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Crisis Resources</h3>
+                    <p>If you're in crisis, please contact:</p>
+                    <ul>
+                        <li>National Crisis Line: <strong>988</strong></li>
+                        <li>Crisis Text Line: <strong>HOME to 741741</strong></li>
+                        <li>Emergency: <strong>911</strong></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 MindCare Student Mental Health. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modals -->
+    <div class="modal" id="moodTrackerModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Mood Tracker</h3>
+                <button class="modal-close" onclick="closeModal('moodTrackerModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body" id="moodTrackerContent">
+                <!-- Mood tracker will be loaded here -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
